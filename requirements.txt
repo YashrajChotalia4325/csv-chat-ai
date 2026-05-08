@@ -1,0 +1,7 @@
+streamlit
+langchain-groq
+langchain-experimental
+langchain-classic
+pandas
+python-dotenv
+tabulate
